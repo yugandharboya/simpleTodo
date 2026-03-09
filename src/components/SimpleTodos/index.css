@@ -1,0 +1,26 @@
+.bg-container {
+  min-height: 100vh;
+  background-color: #ffc2a0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Roboto;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  width: 500px;
+}
+
+.heading {
+  text-align: center;
+  color: #ff8542;
+  margin-bottom: 30px;
+}
+
+.results-container {
+  list-style-type: none;
+  padding: 0;
+}
